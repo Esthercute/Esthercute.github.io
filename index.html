@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nguyễn Anh Hải Ngọc · Big Data & Supply Chain Consultant</title>
+<title>Nguyễn Anh Hải Ngọc · Solution Consultant</title>
 <style>
 :root{--bg:#f7f8f6;--card:#fff;--ink:#16211d;--mute:#5b6a64;--line:#dfe5e1;--acc:#0f766e;--acc2:#e0f2ee;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
@@ -11,11 +11,14 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 :root[data-theme="dark"]{--bg:#0f1715;--card:#17211e;--ink:#e8efec;--mute:#9db0a8;--line:#27352f;--acc:#4fd1c0;--acc2:#16312d;color-scheme:dark}
 html{scroll-padding-top:70px;scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-nav div{max-width:960px;margin:auto;padding:12px 20px;display:flex;gap:18px;align-items:center;overflow-x:auto;white-space:nowrap}
-nav b{margin-right:auto}nav a{color:var(--mute);font-size:14px}
+nav div{max-width:960px;margin:auto;padding:10px 20px;display:flex;gap:16px;align-items:center;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mute);font-size:14px}
+.lg{margin-left:auto;display:flex;gap:4px;position:sticky;right:0;background:var(--bg);padding-left:8px}
+.lg button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--mute);padding:3px 10px;border-radius:8px;cursor:pointer}
+.lg button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
 main{max-width:960px;margin:auto;padding:0 20px 60px}
 section{padding:48px 0 8px}
 h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:0 0 20px}
@@ -47,95 +50,151 @@ footer{max-width:960px;margin:auto;padding:24px 20px 40px;color:var(--mute);font
 </style>
 </head>
 <body>
-<nav><div><b>Hải Ngọc</b><a href="#about">Giới thiệu</a><a href="#focus">Định hướng</a><a href="#exp">Kinh nghiệm</a><a href="#projects">Dự án</a><a href="#publication">Công bố</a><a href="#skills">Kỹ năng</a><a href="#contact">Liên hệ</a></div></nav>
+<nav><div>
+<a href="#about" data-k="nA"></a><a href="#focus" data-k="nF"></a><a href="#exp" data-k="nE"></a><a href="#projects" data-k="nP"></a><a href="#publication" data-k="nU"></a><a href="#skills" data-k="nS"></a><a href="#contact" data-k="nC"></a>
+<span class="lg"><button data-l="vi">VI</button><button data-l="en">EN</button><button data-l="ja">日本語</button></span>
+</div></nav>
 <main>
 <header class="hero">
 <div class="av" aria-hidden="true">HN</div>
 <div>
 <h1>Nguyễn Anh Hải Ngọc</h1>
-<p class="role">Solution Consultant · Truy xuất nguồn gốc · Big Data cho Logistics &amp; Supply Chain</p>
+<p class="role" data-k="role"></p>
 <div class="tags"><span class="tag">Solution Consultant</span><span class="tag">Data Engineering</span><span class="tag">Machine Learning</span><span class="tag">ERP / SAP</span></div>
-<a class="btn p" href="#contact">Liên hệ</a><a class="btn" href="#exp">Xem kinh nghiệm</a>
+<a class="btn p" href="#contact" data-k="b1"></a><a class="btn" href="#exp" data-k="b2"></a>
 </div>
 </header>
 
-<section id="about">
-<h2>Giới thiệu</h2>
-<p>Tôi tốt nghiệp ngành Công nghệ thông tin (chương trình Việt–Nhật, định hướng Data Science) tại Trường Đại học Công nghệ Thông tin – ĐHQG-HCM. Tôi có nền tảng vững về dữ liệu: xây pipeline ETL, truy vấn SQL, dashboard Power BI và mô hình học máy; đồng thời hiểu quy trình nghiệp vụ chuỗi cung ứng nhờ làm hệ thống quản lý supply chain cho ngành dệt may, học SAP S/4HANA và triển khai thực tế các hệ thống truy xuất nguồn gốc.</p>
-<p>Hiện tôi đang làm <b>Solution Consultant</b> tại <b>Công ty Cổ phần Công nghệ Checkee</b>, chuyên về giải pháp truy xuất nguồn gốc. Mục tiêu của tôi là trở thành consultant đứng giữa nghiệp vụ logistics – supply chain và hạ tầng dữ liệu lớn, giúp doanh nghiệp biến dữ liệu chuỗi cung ứng thành quyết định.</p>
-</section>
+<section id="about"><h2 data-k="nA"></h2><p data-k="a1"></p><p data-k="a2"></p></section>
 
-<section id="focus">
-<h2>Định hướng chuyên môn</h2>
+<section id="focus"><h2 data-k="nF"></h2>
 <div class="grid">
-<div class="card"><h3>Truy xuất nguồn gốc</h3><p>Khảo sát nghiệp vụ, số hoá dữ liệu, đào tạo đối tác và vận hành hệ thống truy xuất nguồn gốc cho địa phương, trường học, bếp ăn công nghiệp.</p></div>
-<div class="card"><h3>Logistics &amp; Supply Chain</h3><p>Mua hàng, bán hàng, kho, hợp đồng, đối tác; dữ liệu xuất nhập khẩu theo mã HS; quy trình trên SAP S/4HANA.</p></div>
-<div class="card"><h3>Big Data &amp; AI</h3><p>ETL, kho dữ liệu, PySpark, Kafka, BigQuery; dự báo bằng ML/DL để hỗ trợ ra quyết định sớm.</p></div>
-</div>
-</section>
+<div class="card"><h3 data-k="f1t"></h3><p data-k="f1d"></p></div>
+<div class="card"><h3>Logistics &amp; Supply Chain</h3><p data-k="f2d"></p></div>
+<div class="card"><h3>Big Data &amp; AI</h3><p data-k="f3d"></p></div>
+</div></section>
 
-<section id="exp">
-<h2>Kinh nghiệm</h2>
+<section id="exp"><h2 data-k="nE"></h2>
 <div class="tl">
-<div class="item"><div class="d">Hiện tại</div><h3>Solution Consultant</h3><div class="o">Công ty Cổ phần Công nghệ Checkee · Giải pháp truy xuất nguồn gốc</div>
-<ul><li>Hướng dẫn, đào tạo đối tác về giải pháp công nghệ.</li><li>Số hoá, tạo dữ liệu và vận hành hệ thống.</li><li>Khảo sát, phân tích nghiệp vụ, xây dựng tài liệu và quy trình.</li><li>Phối hợp xử lý lỗi, quản lý tài khoản, phân quyền và phát triển ứng dụng.</li><li><b>Đã triển khai:</b></li><li>Hỗ trợ triển khai cổng thông tin truy xuất nguồn gốc tỉnh Khánh Hoà và Đồng Nai.</li><li>Triển khai hệ thống truy xuất nguồn gốc và số hoá sổ kiểm thực lưu mẫu tại các trường học ở Đồng Nai và TP. Hồ Chí Minh.</li><li>Triển khai hệ thống truy xuất nguồn gốc và số hoá sổ kiểm thực lưu mẫu tại các bếp ăn công nghiệp.</li></ul></div>
-<div class="item"><div class="d">03/2026 – 06/2026</div><h3>IT &amp; Database Support (Intern)</h3><div class="o">Soltec Engineering Vietnam</div>
-<ul><li>Tham gia phân tích quy trình và thiết kế lược đồ cơ sở dữ liệu quan hệ chuẩn hóa cho hệ thống quản lý kho.</li><li>Hỗ trợ vận hành mạng nội bộ (LAN/Wi-Fi, IP), cấu hình phần mềm kỹ thuật và xử lý sự cố cho người dùng.</li></ul></div>
-<div class="item"><div class="d">2024 – 2026</div><h3>Nghiên cứu sinh viên</h3><div class="o">Nhóm nghiên cứu UIT-Datachain</div>
-<ul><li>Nghiên cứu ứng dụng deep learning dự đoán sớm kết quả học tập trên dữ liệu MOOCs.</li><li>Đồng tác giả bài báo được chấp nhận và trình bày tại hội nghị quốc tế ICCAE 2026.</li></ul></div>
-<div class="item"><div class="d">11/2023 – 08/2024</div><h3>Data Analyst / Data Engineer (Intern)</h3><div class="o">Sustainable Textile Solutions – STS Group</div>
-<ul><li>Xây dựng và duy trì web scraper thu thập dữ liệu xuất nhập khẩu dệt may theo mã HS, phục vụ đội kinh doanh.</li><li>Thiết kế pipeline ETL làm sạch, biến đổi và nạp dữ liệu logistics vào cơ sở dữ liệu nội bộ.</li><li>Viết truy vấn SQL tổng hợp dữ liệu; xây dashboard Power BI theo dõi chỉ số và xu hướng xuất nhập khẩu.</li></ul></div>
-</div>
-</section>
+<div class="item"><div class="d" data-k="now"></div><h3>Solution Consultant</h3><div class="o" data-k="cO"></div><ul data-k="cL"></ul></div>
+<div class="item"><div class="d">03/2026 – 06/2026</div><h3 data-k="sT"></h3><div class="o">Soltec Engineering Vietnam</div><ul data-k="sL"></ul></div>
+<div class="item"><div class="d">2024 – 2026</div><h3 data-k="rT"></h3><div class="o" data-k="rO"></div><ul data-k="rL"></ul></div>
+<div class="item"><div class="d">11/2023 – 08/2024</div><h3 data-k="tT"></h3><div class="o">Sustainable Textile Solutions – STS Group</div><ul data-k="tL"></ul></div>
+</div></section>
 
-<section id="projects">
-<h2>Dự án</h2>
+<section id="projects"><h2 data-k="nP"></h2>
 <div class="grid">
-<div class="card"><h3>Supply Chain Management System</h3><p>Ngành dệt may · Trưởng nhóm 3 người</p><ul><li>Ánh xạ quy trình mua hàng, bán hàng, R&amp;D, kho thành workflow hệ thống.</li><li>Thiết kế ERD (hợp đồng, đối tác, sản phẩm, kho) và ma trận phân quyền RBAC cho 5 vai trò.</li><li>Viết tài liệu yêu cầu nghiệp vụ và kỹ thuật.</li></ul></div>
-<div class="card"><h3>Dự đoán hành vi khách hàng</h3><p>Online Retail · Machine Learning</p><ul><li>Pipeline tiền xử lý tự động và feature engineering.</li><li>Cân bằng dữ liệu bằng SMOTE; tinh chỉnh XGBoost bằng cross-validation để dự đoán khách mua lại sau 90 ngày.</li></ul></div>
-<div class="card"><h3>Dự án phụ</h3><p>Game 2D RPG “Dungeon Treasures” (Unity, C#) và giao diện web cho trang nông nghiệp công nghệ cao (Bootstrap 5, jQuery).</p></div>
-</div>
-</section>
+<div class="card"><h3>Supply Chain Management System</h3><p data-k="p1s"></p><ul data-k="p1l"></ul></div>
+<div class="card"><h3 data-k="p2t"></h3><p>Online Retail · Machine Learning</p><ul data-k="p2l"></ul></div>
+<div class="card"><h3 data-k="p3t"></h3><p data-k="p3d"></p></div>
+</div></section>
 
-<section id="publication">
-<h2>Công bố khoa học</h2>
+<section id="publication"><h2 data-k="nU"></h2>
 <div class="card"><h3>G-BLOP: A GAIN-BiLSTM Framework for Early Learning Outcome Prediction in MOOCs</h3>
 <p>Nguyen Ngoc, et al. · <i>Computer and Automation Engineering: Proceedings of the 18th International Conference (ICCAE 2026)</i>, Sydney, Australia, 12–14/03/2026 · IOS Press, 2026.</p>
-<p style="margin-top:10px"><a class="btn p" href="https://doi.org/10.3233/FAIA260858">Đọc bài báo · DOI 10.3233/FAIA260858</a></p>
-<ul><li>Khung GAIN-BiLSTM dự đoán sớm kết quả học tập trên dữ liệu MOOCs.</li><li>Độ hiệu quả dự đoán trên 92% trên MOOCCubeX; độ đầy đủ dữ liệu đạt 1.0, vượt KNN và missForest.</li><li>Phân loại 3 lớp để nhận diện học viên có nguy cơ bỏ học.</li></ul></div>
-</section>
+<ul data-k="uL"></ul>
+<p style="margin-top:10px"><a class="btn p" href="https://doi.org/10.3233/FAIA260858"><span data-k="uB"></span> · DOI 10.3233/FAIA260858</a></p></div></section>
 
-<section id="skills">
-<h2>Kỹ năng</h2>
+<section id="skills"><h2 data-k="nS"></h2>
 <div class="sk">
-<div class="card"><h3>Dữ liệu &amp; Big Data</h3><div class="chips"><span>SQL</span><span>Python</span><span>R</span><span>PostgreSQL</span><span>MySQL</span><span>SQL Server</span><span>MongoDB</span><span>BigQuery</span><span>DuckDB</span><span>PySpark</span><span>Kafka</span><span>ETL</span></div></div>
-<div class="card"><h3>BI &amp; Phân tích</h3><div class="chips"><span>Power BI</span><span>Excel nâng cao</span><span>A/B Testing</span><span>Hypothesis Testing</span><span>Regression</span><span>Data Storytelling</span></div></div>
+<div class="card"><h3 data-k="k1"></h3><div class="chips"><span>SQL</span><span>Python</span><span>R</span><span>PostgreSQL</span><span>MySQL</span><span>SQL Server</span><span>MongoDB</span><span>BigQuery</span><span>DuckDB</span><span>PySpark</span><span>Kafka</span><span>ETL</span></div></div>
+<div class="card"><h3 data-k="k2"></h3><div class="chips"><span>Power BI</span><span>Advanced Excel</span><span>A/B Testing</span><span>Hypothesis Testing</span><span>Regression</span><span>Data Storytelling</span></div></div>
 <div class="card"><h3>Machine Learning</h3><div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>XGBoost</span><span>Pandas</span><span>NumPy</span></div></div>
-<div class="card"><h3>ERP &amp; Hệ thống</h3><div class="chips"><span>SAP S/4HANA (Sourcing &amp; Procurement)</span><span>Oracle APEX</span><span>ERD</span><span>RBAC</span><span>UAT</span><span>RESTful API</span></div></div>
-<div class="card"><h3>Công cụ</h3><div class="chips"><span>Git</span><span>Azure</span><span>Ubuntu</span><span>MS Project</span><span>C#</span><span>ReactJS</span><span>HTML/CSS</span></div></div>
-<div class="card"><h3>Kỹ năng mềm</h3><div class="chips"><span>Thu thập yêu cầu</span><span>Tài liệu kỹ thuật</span><span>Dẫn dắt nhóm</span><span>Thuyết trình</span><span>Giải quyết vấn đề</span></div></div>
-</div>
-</section>
+<div class="card"><h3 data-k="k4"></h3><div class="chips"><span>SAP S/4HANA</span><span>Oracle APEX</span><span>ERD</span><span>RBAC</span><span>UAT</span><span>RESTful API</span></div></div>
+<div class="card"><h3 data-k="k5"></h3><div class="chips"><span>Git</span><span>Azure</span><span>Ubuntu</span><span>MS Project</span><span>C#</span><span>ReactJS</span><span>HTML/CSS</span></div></div>
+<div class="card"><h3 data-k="k6"></h3><div class="chips" data-k="kS"></div></div>
+</div></section>
 
-<section id="edu">
-<h2>Học vấn &amp; ngoại ngữ</h2>
+<section id="edu"><h2 data-k="nD"></h2>
 <div class="card rows">
-<div><b>2022 – 2026</b><span>Đại học Công nghệ Thông tin – ĐHQG-HCM · CNTT, chương trình Việt–Nhật (định hướng Data Science) · GPA 7.7/10</span></div>
-<div><b>2019 – 2022</b><span>Trường THPT Chuyên Tiền Giang</span></div>
-<div><b>Chứng nhận</b><span>Business Processes in SAP S/4HANA Sourcing and Procurement</span></div>
-<div><b>Tiếng Nhật</b><span>JLPT N3</span></div>
-<div><b>Tiếng Anh</b><span>B1</span></div>
-</div>
-</section>
+<div><b>2022 – 2026</b><span data-k="eU"></span></div>
+<div><b>2019 – 2022</b><span data-k="eH"></span></div>
+<div><b data-k="eCl"></b><span>Business Processes in SAP S/4HANA Sourcing and Procurement</span></div>
+<div><b data-k="eJl"></b><span>JLPT N3</span></div>
+<div><b data-k="eEl"></b><span>B1</span></div>
+</div></section>
 
-<section id="contact">
-<h2>Liên hệ</h2>
-<div class="card">
-<p>Tôi luôn sẵn sàng trao đổi về tư vấn triển khai, truy xuất nguồn gốc, dữ liệu chuỗi cung ứng và các cơ hội hợp tác.</p>
-<p style="margin-top:12px"><a class="btn p" href="mailto:annaatherna@gmail.com">annaatherna@gmail.com</a><a class="btn" href="tel:0376374908">0376374908</a><a class="btn" href="https://linkedin.com/in/nguyễn-anh-hải-ngọc">LinkedIn</a><a class="btn" href="https://github.com/Esthercute">GitHub</a></p>
-</div>
-</section>
+<section id="contact"><h2 data-k="nC"></h2>
+<div class="card"><p data-k="cD"></p>
+<p style="margin-top:12px"><a class="btn p" href="mailto:annaatherna@gmail.com">annaatherna@gmail.com</a><a class="btn" href="tel:0376374908">0376374908</a><a class="btn" href="https://linkedin.com/in/nguyễn-anh-hải-ngọc">LinkedIn</a><a class="btn" href="https://github.com/Esthercute">GitHub</a></p></div></section>
 </main>
 <footer>© 2026 Nguyễn Anh Hải Ngọc · Hồ Chí Minh city</footer>
+<script>
+const L=a=>a.map(x=>"<li>"+x+"</li>").join("");
+const C=a=>a.map(x=>"<span>"+x+"</span>").join("");
+const T={
+vi:{nA:"Giới thiệu",nF:"Định hướng",nE:"Kinh nghiệm",nP:"Dự án",nU:"Công bố khoa học",nS:"Kỹ năng",nC:"Liên hệ",nD:"Học vấn & ngoại ngữ",
+role:"Solution Consultant · Truy xuất nguồn gốc · Big Data cho Logistics &amp; Supply Chain",b1:"Liên hệ",b2:"Xem kinh nghiệm",
+a1:"Tôi tốt nghiệp ngành Công nghệ thông tin (chương trình Việt–Nhật, định hướng Data Science) tại Trường Đại học Công nghệ Thông tin – ĐHQG-HCM. Tôi có nền tảng vững về dữ liệu: xây pipeline ETL, truy vấn SQL, dashboard Power BI và mô hình học máy; đồng thời hiểu quy trình nghiệp vụ chuỗi cung ứng nhờ làm hệ thống quản lý supply chain cho ngành dệt may, học SAP S/4HANA và triển khai thực tế các hệ thống truy xuất nguồn gốc.",
+a2:"Hiện tôi đang làm <b>Solution Consultant</b> tại <b>Công ty Cổ phần Công nghệ Checkee</b>, chuyên về giải pháp truy xuất nguồn gốc. Mục tiêu của tôi là trở thành consultant đứng giữa nghiệp vụ logistics – supply chain và hạ tầng dữ liệu lớn, giúp doanh nghiệp biến dữ liệu chuỗi cung ứng thành quyết định.",
+f1t:"Truy xuất nguồn gốc",f1d:"Khảo sát nghiệp vụ, số hoá dữ liệu, đào tạo đối tác và vận hành hệ thống truy xuất nguồn gốc cho địa phương, trường học, bếp ăn công nghiệp.",
+f2d:"Mua hàng, bán hàng, kho, hợp đồng, đối tác; dữ liệu xuất nhập khẩu theo mã HS; quy trình trên SAP S/4HANA.",
+f3d:"ETL, kho dữ liệu, PySpark, Kafka, BigQuery; dự báo bằng ML/DL để hỗ trợ ra quyết định sớm.",
+now:"Hiện tại",cO:"Công ty Cổ phần Công nghệ Checkee · Giải pháp truy xuất nguồn gốc",
+cL:L(["Hướng dẫn, đào tạo đối tác về giải pháp công nghệ.","Số hoá, tạo dữ liệu và vận hành hệ thống.","Khảo sát, phân tích nghiệp vụ, xây dựng tài liệu và quy trình.","Phối hợp xử lý lỗi, quản lý tài khoản, phân quyền và phát triển ứng dụng.","<b>Đã triển khai:</b>","Hỗ trợ triển khai cổng thông tin truy xuất nguồn gốc tỉnh Khánh Hoà và Đồng Nai.","Triển khai hệ thống truy xuất nguồn gốc và số hoá sổ kiểm thực lưu mẫu tại các trường học ở Đồng Nai và TP. Hồ Chí Minh.","Triển khai hệ thống truy xuất nguồn gốc và số hoá sổ kiểm thực lưu mẫu tại các bếp ăn công nghiệp."]),
+sT:"IT & Database Support (Intern)",sL:L(["Tham gia phân tích quy trình và thiết kế lược đồ cơ sở dữ liệu quan hệ chuẩn hóa cho hệ thống quản lý kho.","Hỗ trợ vận hành mạng nội bộ (LAN/Wi-Fi, IP), cấu hình phần mềm kỹ thuật và xử lý sự cố cho người dùng."]),
+rT:"Nghiên cứu sinh viên",rO:"Nhóm nghiên cứu UIT-Datachain",rL:L(["Nghiên cứu ứng dụng deep learning dự đoán sớm kết quả học tập trên dữ liệu MOOCs.","Đồng tác giả bài báo được chấp nhận và trình bày tại hội nghị quốc tế ICCAE 2026."]),
+tT:"Data Analyst / Data Engineer (Intern)",tL:L(["Xây dựng và duy trì web scraper thu thập dữ liệu xuất nhập khẩu dệt may theo mã HS, phục vụ đội kinh doanh.","Thiết kế pipeline ETL làm sạch, biến đổi và nạp dữ liệu logistics vào cơ sở dữ liệu nội bộ.","Viết truy vấn SQL tổng hợp dữ liệu; xây dashboard Power BI theo dõi chỉ số và xu hướng xuất nhập khẩu."]),
+p1s:"Ngành dệt may · Trưởng nhóm 3 người",p1l:L(["Ánh xạ quy trình mua hàng, bán hàng, R&amp;D, kho thành workflow hệ thống.","Thiết kế ERD (hợp đồng, đối tác, sản phẩm, kho) và ma trận phân quyền RBAC cho 5 vai trò.","Viết tài liệu yêu cầu nghiệp vụ và kỹ thuật."]),
+p2t:"Dự đoán hành vi khách hàng",p2l:L(["Pipeline tiền xử lý tự động và feature engineering.","Cân bằng dữ liệu bằng SMOTE; tinh chỉnh XGBoost bằng cross-validation để dự đoán khách mua lại sau 90 ngày."]),
+p3t:"Dự án phụ",p3d:"Game 2D RPG “Dungeon Treasures” (Unity, C#) và giao diện web cho trang nông nghiệp công nghệ cao (Bootstrap 5, jQuery).",
+uL:L(["Khung GAIN-BiLSTM dự đoán sớm kết quả học tập trên dữ liệu MOOCs.","Độ hiệu quả dự đoán trên 92% trên MOOCCubeX; độ đầy đủ dữ liệu đạt 1.0, vượt KNN và missForest.","Phân loại 3 lớp để nhận diện học viên có nguy cơ bỏ học."]),uB:"Đọc bài báo",
+k1:"Dữ liệu & Big Data",k2:"BI & Phân tích",k4:"ERP & Hệ thống",k5:"Công cụ",k6:"Kỹ năng mềm",kS:C(["Thu thập yêu cầu","Tài liệu kỹ thuật","Dẫn dắt nhóm","Thuyết trình","Giải quyết vấn đề"]),
+eU:"Đại học Công nghệ Thông tin – ĐHQG-HCM · CNTT, chương trình Việt–Nhật (định hướng Data Science) · GPA 7.7/10",eH:"Trường THPT Chuyên Tiền Giang",eCl:"Chứng nhận",eJl:"Tiếng Nhật",eEl:"Tiếng Anh",
+cD:"Tôi luôn sẵn sàng trao đổi về tư vấn triển khai, truy xuất nguồn gốc, dữ liệu chuỗi cung ứng và các cơ hội hợp tác."},
+en:{nA:"About",nF:"Focus",nE:"Experience",nP:"Projects",nU:"Publication",nS:"Skills",nC:"Contact",nD:"Education & languages",
+role:"Solution Consultant · Traceability · Big Data for Logistics &amp; Supply Chain",b1:"Contact me",b2:"View experience",
+a1:"I graduated in Information Technology (Vietnam–Japan Program, Data Science orientation) from the University of Information Technology – VNUHCM. I have a solid data foundation: ETL pipelines, SQL, Power BI dashboards and machine learning models. I also understand supply chain operations from designing a supply chain management system for the textile industry, studying SAP S/4HANA and implementing real-world traceability systems.",
+a2:"I currently work as a <b>Solution Consultant</b> at <b>Checkee Technology JSC</b>, specializing in traceability solutions. My goal is to become a consultant at the intersection of logistics and supply chain operations and big data infrastructure, helping companies turn supply chain data into decisions.",
+f1t:"Traceability",f1d:"Business surveys, data digitization, partner training and system operation for traceability systems serving provinces, schools and industrial kitchens.",
+f2d:"Procurement, sales, warehouse, contracts and partners; import/export data by HS code; processes in SAP S/4HANA.",
+f3d:"ETL, data warehousing, PySpark, Kafka, BigQuery; ML/DL forecasting for early decision support.",
+now:"Present",cO:"Checkee Technology JSC · Traceability solutions",
+cL:L(["Guide and train partners on the technology solution.","Digitize and create data, and operate the system.","Survey and analyze business processes; write documentation and procedures.","Coordinate troubleshooting, manage accounts and permissions, and develop applications.","<b>Deployed:</b>","Supported deployment of traceability portals for Khanh Hoa and Dong Nai provinces.","Deployed traceability systems and digitized food inspection and sample-retention logbooks at schools in Dong Nai and Ho Chi Minh City.","Deployed the same systems at industrial kitchens."]),
+sT:"IT & Database Support (Intern)",sL:L(["Took part in workflow analysis and designed normalized relational database schemas for a warehouse management system.","Assisted with internal network operations (LAN/Wi-Fi, IP), configured engineering software and troubleshot end-user issues."]),
+rT:"Undergraduate Researcher",rO:"UIT-Datachain Research Group",rL:L(["Researched deep learning for early prediction of learning outcomes on MOOC datasets.","Co-authored a paper accepted and presented at the international conference ICCAE 2026."]),
+tT:"Data Analyst / Data Engineer (Intern)",tL:L(["Built and maintained web scrapers collecting textile import/export data by HS code for the sales team.","Designed ETL pipelines to clean, transform and load logistics data into internal databases.","Wrote SQL queries to aggregate data and built Power BI dashboards tracking import/export metrics and trends."]),
+p1s:"Textile industry · Team lead of 3",p1l:L(["Mapped procurement, sales, R&amp;D and inventory processes into system workflows.","Designed the ERD (contracts, partners, products, warehouses) and an RBAC matrix for 5 roles.","Wrote business requirement and technical documentation."]),
+p2t:"Customer Behavior Prediction",p2l:L(["Automated preprocessing pipeline and feature engineering.","Balanced data with SMOTE and tuned XGBoost with cross-validation to predict repeat purchases within 90 days."]),
+p3t:"Side projects",p3d:"“Dungeon Treasures” 2D RPG (Unity, C#) and a front-end website for high-tech agriculture (Bootstrap 5, jQuery).",
+uL:L(["GAIN-BiLSTM framework for early prediction of learning outcomes on MOOC data.","Over 92% predictive effectiveness on MOOCCubeX; data completeness of 1.0, outperforming KNN and missForest.","3-class classification to identify at-risk learners."]),uB:"Read the paper",
+k1:"Data & Big Data",k2:"BI & Analytics",k4:"ERP & Systems",k5:"Tools",k6:"Soft skills",kS:C(["Requirement gathering","Technical documentation","Team leadership","Presentation","Problem solving"]),
+eU:"University of Information Technology – VNUHCM · IT, Vietnam–Japan Program (Data Science orientation) · GPA 7.7/10",eH:"Tien Giang High School for the Gifted",eCl:"Certificate",eJl:"Japanese",eEl:"English",
+cD:"I’m happy to talk about solution consulting, traceability, supply chain data and collaboration opportunities."},
+ja:{nA:"自己紹介",nF:"専門分野",nE:"職歴",nP:"プロジェクト",nU:"論文",nS:"スキル",nC:"連絡先",nD:"学歴・語学",
+role:"ソリューションコンサルタント · トレーサビリティ · 物流・サプライチェーン向けビッグデータ",b1:"お問い合わせ",b2:"職歴を見る",
+a1:"ベトナム国家大学ホーチミン市校 情報技術大学の日越プログラム（データサイエンス専攻）で情報技術を学びました。ETLパイプライン、SQL、Power BIダッシュボード、機械学習モデルといったデータの基盤に加え、繊維業界向けサプライチェーン管理システムの設計、SAP S/4HANAの学習、トレーサビリティシステムの導入実務を通じて、サプライチェーンの業務を理解しています。",
+a2:"現在は<b>Checkee Technology JSC（Công ty Cổ phần Công nghệ Checkee）</b>で、トレーサビリティソリューションの<b>ソリューションコンサルタント</b>として勤務しています。物流・サプライチェーンの業務とビッグデータ基盤をつなぐコンサルタントを目指し、企業のサプライチェーンデータを意思決定に活かす支援をしたいと考えています。",
+f1t:"トレーサビリティ",f1d:"自治体・学校・給食施設向けトレーサビリティシステムの業務調査、データのデジタル化、パートナー研修、運用を担当。",
+f2d:"購買、販売、倉庫、契約、取引先、HSコード別の輸出入データ、SAP S/4HANAの業務プロセス。",
+f3d:"ETL、データウェアハウス、PySpark、Kafka、BigQuery、ML/DLによる予測で早期の意思決定を支援。",
+now:"現在",cO:"Checkee Technology JSC · トレーサビリティソリューション",
+cL:L(["パートナー向けに技術ソリューションの説明・研修を実施。","データのデジタル化・作成、およびシステム運用。","業務調査・分析、ドキュメントと業務フローの作成。","不具合対応の連携、アカウント管理・権限設定、アプリケーション開発。","<b>導入実績：</b>","カインホア省・ドンナイ省のトレーサビリティポータルの導入を支援。","ドンナイ省・ホーチミン市の学校で、トレーサビリティシステムの導入と検食・保存食記録簿のデジタル化を実施。","給食施設（産業用キッチン）にも同システムを導入。"]),
+sT:"IT・データベースサポート（インターン）",sL:L(["業務フロー分析に参加し、倉庫管理システム向けの正規化されたリレーショナルデータベースを設計。","社内ネットワーク（LAN/Wi-Fi、IP）の運用支援、専門ソフトの設定、ユーザーのトラブル対応。"]),
+rT:"学部生研究員",rO:"UIT-Datachain研究グループ",rL:L(["MOOCsデータを用いた、ディープラーニングによる早期学習成果予測の研究。","共著論文が国際会議ICCAE 2026で採択され、発表。"]),
+tT:"データアナリスト／データエンジニア（インターン）",tL:L(["HSコード別の繊維輸出入データを収集するスクレイパーを構築・保守し、営業チームを支援。","物流データのクレンジング・変換・社内DBへのロードを行うETLパイプラインを設計。","SQLでデータを集計し、輸出入指標とトレンドを可視化するPower BIダッシュボードを作成。"]),
+p1s:"繊維業界 · 3名チームのリーダー",p1l:L(["購買・販売・R&amp;D・在庫の業務プロセスをシステムワークフローに整理。","ERD（契約・取引先・製品・倉庫）と5つの役割向けRBACマトリクスを設計。","業務要件書と技術ドキュメントを作成。"]),
+p2t:"顧客行動の予測",p2l:L(["自動前処理パイプラインと特徴量エンジニアリングを構築。","SMOTEでデータを調整し、交差検証でXGBoostをチューニングして、90日以内の再購入を予測。"]),
+p3t:"個人プロジェクト",p3d:"2D RPG「Dungeon Treasures」（Unity、C#）、ハイテク農業サイトのフロントエンド（Bootstrap 5、jQuery）。",
+uL:L(["MOOCsデータから早期に学習成果を予測するGAIN-BiLSTMフレームワーク。","MOOCCubeXで92%以上の予測有効性を達成。データ完全性1.0で、KNNやmissForestを上回る。","3クラス分類により、リスクの高い学習者を特定。"]),uB:"論文を読む",
+k1:"データ・ビッグデータ",k2:"BI・分析",k4:"ERP・システム",k5:"ツール",k6:"ソフトスキル",kS:C(["要件ヒアリング","技術ドキュメント作成","チームリード","プレゼンテーション","課題解決"]),
+eU:"ベトナム国家大学ホーチミン市校 情報技術大学 · 情報技術（日越プログラム、データサイエンス専攻） · GPA 7.7/10",eH:"ティエンザン・ギフテッド高等学校",eCl:"資格・講座",eJl:"日本語",eEl:"英語",
+cD:"ソリューションコンサルティング、トレーサビリティ、サプライチェーンデータ、協業の機会について、お気軽にご連絡ください。"}
+};
+function setLang(l){
+ document.documentElement.lang=l;
+ document.querySelectorAll("[data-k]").forEach(e=>{e.innerHTML=T[l][e.dataset.k]||""});
+ document.querySelectorAll(".lg button").forEach(b=>b.classList.toggle("on",b.dataset.l===l));
+ document.title="Nguyễn Anh Hải Ngọc · "+(l==="ja"?"ソリューションコンサルタント":"Solution Consultant");
+ try{localStorage.setItem("lang",l)}catch(e){}
+ try{const u=new URL(location.href);u.searchParams.set("lang",l);history.replaceState(null,"",u)}catch(e){}
+}
+document.querySelectorAll(".lg button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let init="";
+try{init=new URLSearchParams(location.search).get("lang")||""}catch(e){}
+if(!T[init]){try{init=localStorage.getItem("lang")||""}catch(e){}}
+if(!T[init]){const n=(navigator.language||"vi").slice(0,2);init=T[n]?n:"vi"}
+setLang(init);
+</script>
 </body>
 </html>
